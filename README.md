@@ -9,7 +9,11 @@
 
 # Syngraphe
 
+
+[![npm weekly downloads](https://img.shields.io/npm/dw/syngraphe?logo=npm&label=weekly%20downloads:&labelColor=black&logoColor=white&color=black)](https://www.npmjs.com/package/syngraphe)
+
 </span>
+
 
 Syngraphe keeps repository context versioned, current, and understandable by both humans and coding
 agents.
