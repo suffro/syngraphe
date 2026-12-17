@@ -111,7 +111,7 @@ const capabilities = [
           </div>
           <br>
           <a href="https://www.npmjs.com/package/syngraphe">
-  <img src="https://img.shields.io/npm/dw/syngraphe?logo=npm&label=weekly%20downloads&color=white&labelColor=1c1c1f&logoColor=white" alt="npm weekly downloads">
+  <img src="https://img.shields.io/npm/dw/syngraphe?logo=npm&label=weekly%20downloads:&color=black&labelColor=black&logoColor=white" alt="npm weekly downloads">
 </a>
           <div class="syg-divider"></div>
           <div class="syg-sections-hooks">
